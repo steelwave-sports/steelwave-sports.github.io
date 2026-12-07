@@ -298,3 +298,14 @@ footer{border-top:1px solid var(--line);padding:23px 6.2%;display:flex;justify-c
     font-size: 8px;
   }
 }
+
+.cycling-image img {
+  width: 65%;
+  height: 85%;
+  object-fit: contain;
+  transition: transform .4s;
+}
+
+.cycling-card:hover .cycling-image img {
+  transform: scale(1.06);
+}
