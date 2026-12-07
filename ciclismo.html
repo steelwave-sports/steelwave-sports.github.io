@@ -5,13 +5,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101010">
-  <meta name="description" content="STEELWAVE Cycling — Equipación y ropa de ciclismo.">
+  <meta name="description" content="STEELWAVE Cycling — Equipación y accesorios de ciclismo.">
   <title>STEELWAVE — Cycling</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body class="cycling-page">
 
   <header class="site-header">
@@ -21,21 +24,110 @@
 
   <main>
 
-    <section class="cycling-intro">
-      <p class="eyebrow">STEELWAVE / PERFORMANCE</p>
-      <h1>CYCLING<span>.</span></h1>
-      <p>Designed to ride. Built to move.</p>
+    <!-- CATÁLOGO DE CICLISMO -->
+    <section id="cycling-shop-view" class="view">
+
+      <div class="cycling-intro">
+        <p class="eyebrow">STEELWAVE / PERFORMANCE</p>
+        <h1>CYCLING<span>.</span></h1>
+        <p>Designed to ride. Built to move.</p>
+      </div>
+
+      <div class="section-heading">
+        <h2>COLECCIÓN DE CICLISMO</h2>
+        <span>03 PRODUCTOS</span>
+      </div>
+
+      <section class="products" aria-label="Catálogo de ciclismo">
+
+        <!-- BOTELLA -->
+        <button class="product-card" onclick="showCyclingProduct(0)">
+          <div class="product-image">
+            <img src="assets/botella.jpg" alt="Botella STEELWAVE">
+            <span class="view-label">VER PRODUCTO ↗</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Botella STEELWAVE</h3>
+              <p>ACCESORIOS</p>
+            </div>
+            <strong>Consultar precio</strong>
+          </div>
+        </button>
+
+        <!-- VISERA -->
+        <button class="product-card" onclick="showCyclingProduct(1)">
+          <div class="product-image">
+            <img src="assets/visera.jpg" alt="Visera STEELWAVE">
+            <span class="view-label">VER PRODUCTO ↗</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Visera STEELWAVE</h3>
+              <p>ACCESORIOS</p>
+            </div>
+            <strong>Consultar precio</strong>
+          </div>
+        </button>
+
+        <!-- CAMISETA MTB -->
+        <button class="product-card" onclick="showCyclingProduct(2)">
+          <div class="product-image">
+            <img src="assets/camiseta-mtb.jpg" alt="Camiseta MTB STEELWAVE">
+            <span class="view-label">VER PRODUCTO ↗</span>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Camiseta MTB STEELWAVE</h3>
+              <p>MOUNTAIN BIKE</p>
+            </div>
+            <strong>Consultar precio</strong>
+          </div>
+        </button>
+
+      </section>
     </section>
 
-    <div class="cycling-heading">
-      <h2>COLECCIÓN DE CICLISMO</h2>
-      <span>NEW COLLECTION</span>
-    </div>
+    <!-- FICHA INDIVIDUAL -->
+    <section id="cycling-product-view" class="view product-detail" hidden>
 
-    <section class="cycling-empty">
-      <p>STEELWAVE CYCLING</p>
-      <h2>RIDE YOUR<br>OWN WAY<span>.</span></h2>
-      <span>PRÓXIMAMENTE</span>
+      <button class="back-button" onclick="showCyclingShop()">
+        ← VOLVER A PRODUCTOS
+      </button>
+
+      <div class="detail-layout">
+
+        <div class="detail-image">
+          <img id="cycling-detail-img" src="" alt="">
+        </div>
+
+        <div class="detail-copy">
+
+          <p class="eyebrow">STEELWAVE / CYCLING</p>
+
+          <h1 id="cycling-detail-name"></h1>
+
+          <p id="cycling-detail-variant" class="detail-variant"></p>
+
+          <p class="detail-price">
+            Precio: <strong>por confirmar</strong>
+          </p>
+
+          <div class="detail-rule"></div>
+
+          <h2>¿QUIERES EL TUYO?</h2>
+
+          <a
+            id="cycling-whatsapp"
+            class="phone-placeholder"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer">
+            PEDIR POR WHATSAPP →
+          </a>
+
+        </div>
+      </div>
     </section>
 
   </main>
@@ -44,6 +136,8 @@
     <span>© 2026 STEELWAVE</span>
     <span>MADE TO MOVE.</span>
   </footer>
+
+  <script src="script-ciclismo.js"></script>
 
 </body>
 </html>
