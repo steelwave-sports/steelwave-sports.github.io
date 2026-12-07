@@ -309,3 +309,53 @@ footer{border-top:1px solid var(--line);padding:23px 6.2%;display:flex;justify-c
 .cycling-card:hover .cycling-image img {
   transform: scale(1.06);
 }
+
+
+/* CENTRADO UNIFORME DE LAS DOS COLECCIONES */
+
+.category-grid {
+  align-items: stretch;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.category-image {
+  width: 100%;
+  height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.casual-image,
+.cycling-image {
+  background: #f2f2f0;
+}
+
+.casual-image img,
+.cycling-image img {
+  display: block;
+  width: 65%;
+  height: 85%;
+  margin: auto;
+  object-fit: contain;
+  object-position: center center;
+  mix-blend-mode: multiply;
+  transition: transform .4s;
+}
+
+.casual-card:hover .category-image img,
+.cycling-card:hover .category-image img {
+  transform: scale(1.06);
+}
+
+@media(max-width:700px) {
+  .category-image {
+    height: 310px;
+  }
+}
